@@ -12,20 +12,20 @@
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="preload" href="/assets/fonts/dm-mono-500.woff2" as="font" type="font/woff2" crossorigin />
 <title>Crème: brighter highs that don't get harsh | AnyMeans Audio</title>
-<meta name="description" content="Crème brightens the top end of a vocal, drums or a full mix without the harshness of an EQ boost. It does the parallel crushed-highs trick in one VST3 plug-in. Coming soon." />
+<meta name="description" content="Crème brightens the top end of a vocal, drums or a full mix without the harshness of an EQ boost. It does the parallel crushed-highs trick in one plug-in." />
 <link rel="canonical" href="https://anymeansaudio.com/creme" />
 <meta property="og:site_name" content="AnyMeans Audio" />
-<meta property="og:title" content="Crème: brighter highs that don't get harsh (coming soon)" />
-<meta property="og:description" content="Crème brightens the top end of a vocal, drums or a full mix without the harshness of an EQ boost. Coming soon from AnyMeans Audio." />
+<meta property="og:title" content="Crème: brighter highs that don't get harsh" />
+<meta property="og:description" content="Crème brightens the top end of a vocal, drums or a full mix without the harshness of an EQ boost. Free from AnyMeans Audio." />
 <meta property="og:type" content="product" />
 <meta property="og:url" content="https://anymeansaudio.com/creme" />
 <meta property="og:image" content="https://anymeansaudio.com/assets/og/creme.png" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
-<meta property="og:image:alt" content="Crème by AnyMeans Audio, coming soon" />
+<meta property="og:image:alt" content="Crème by AnyMeans Audio" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Crème: brighter highs that don't get harsh (coming soon)" />
-<meta name="twitter:description" content="Crème brightens the top end of a vocal, drums or a full mix without the harshness of an EQ boost. Coming soon from AnyMeans Audio." />
+<meta name="twitter:title" content="Crème: brighter highs that don't get harsh" />
+<meta name="twitter:description" content="Crème brightens the top end of a vocal, drums or a full mix without the harshness of an EQ boost. Free from AnyMeans Audio." />
 <meta name="twitter:image" content="https://anymeansaudio.com/assets/og/creme.png" />
 <script type="application/ld+json">
 {
@@ -253,9 +253,27 @@ a.card:hover{border-color:var(--line-3);transform:translateY(-2px)}
   .crosssell{flex-direction:row;align-items:center;justify-content:space-between;gap:32px}
 }
 /* @soon:end */
+.has-buybar{padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
+.buybar{position:fixed;left:0;right:0;bottom:0;z-index:55;border-top:1px solid var(--line-2);transition:transform .35s cubic-bezier(.2,.8,.2,1),visibility .35s}
+.buybar::before{content:"";position:absolute;inset:0;z-index:-1;background:rgba(14,17,23,.88);-webkit-backdrop-filter:saturate(160%) blur(18px);backdrop-filter:saturate(160%) blur(18px)}
+.js .buybar{transform:translateY(105%);visibility:hidden}
+.js .buybar.is-on{transform:none;visibility:visible}
+.buybar__in{display:flex;align-items:center;gap:10px;min-height:76px;padding-top:12px;padding-bottom:calc(12px + env(safe-area-inset-bottom,0px))}
+.buybar__prod{display:none;align-items:center;gap:12px;min-width:0}
+.buybar__prod .el{--el:38px}
+.buybar__name{display:flex;flex-direction:column;line-height:1.25}
+.buybar__name strong{font-weight:650;letter-spacing:-.015em}
+.buybar__name span{font-size:13px;color:var(--muted)}
+.buybar .btn{--h:48px;margin-left:auto;padding:0 20px;gap:0}
+  .buybar__prod{display:flex}
+  .buybar .btn{margin-left:4px;min-width:190px}
+@media (min-width:768px){
+  .buybar__prod{display:flex}
+  .buybar .btn{margin-left:4px;min-width:190px}
+}
 </style>
 </head>
-<body style="--tint-a:#f0c477;--tint-b:#c9862f">
+<body class="has-buybar" style="--tint-a:#f0c477;--tint-b:#c9862f">
 <a class="skip" href="#main">Skip to content</a>
 
 <!-- @header:start -->
@@ -278,7 +296,7 @@ a.card:hover{border-color:var(--line-3);transform:translateY(-2px)}
         <li><a href="/creme" aria-current="page">
           <span class="el el--creme" aria-hidden="true"><span class="el__n">2</span><span class="el__sym">Cr</span></span>
           <span class="menu__text"><span class="menu__name">Crème</span><span class="menu__desc">Brighter highs that don't get harsh</span></span>
-          <span class="menu__status">Soon</span>
+          <span class="menu__status">Free</span>
         </a></li>
         <li><a href="/vocalyst">
           <span class="el el--vocalyst" aria-hidden="true"><span class="el__n">3</span><span class="el__sym">Vo</span></span>
@@ -298,21 +316,19 @@ a.card:hover{border-color:var(--line-3);transform:translateY(-2px)}
 <!-- @header:end -->
 
 <main id="main" tabindex="-1">
-  <section class="soon-hero">
+  <section class="soon-hero" data-hide-buybar>
     <div class="wrap soon-hero__grid">
       <div class="soon-hero__copy">
         <span class="el el--creme el--lg" aria-hidden="true"><span class="el__n">2</span><span class="el__sym">Cr</span><span class="el__name">Crème</span></span>
-        <p class="eyebrow"><span class="dot dot--soon"></span>Coming soon</p>
+        <p class="eyebrow"><span class="dot"></span>Free download</p>
         <h1 class="soon-title">Crème</h1>
         <p class="soon-tagline">Brighter highs that don't get harsh</p>
         <p class="lede">Mastering engineers have a trick for this. They send the track to a spare bus, cut everything but the highs, crush those with a very fast limiter and blend them back in under the original. Crème does all of that inside one plug-in, with no bus to set up and no latency.</p>
-        <p class="formats">VST3 · macOS · Windows</p>
+        <p class="formats">VST3 · AU · macOS · Windows</p>
         <div class="follow">
-          <p>We'll post about it when it's out.</p>
+          <p>Free. Checkout asks for an email only. Your key and the downloads land in your inbox.</p>
           <div class="follow__links">
-            <a class="btn btn-ghost" href="https://www.instagram.com/anymeansaudio/">Instagram</a>
-            <a class="btn btn-ghost" href="https://www.youtube.com/@AnyMeansAudio">YouTube</a>
-            <a class="btn btn-ghost" href="https://www.tiktok.com/@anymeansaudio">TikTok</a>
+            <a class="btn btn-primary" href="https://buy.stripe.com/9B63cw6Vu2xC1zTeXhfYY0e">Get Crème free</a>
           </div>
         </div>
       </div>
@@ -365,7 +381,7 @@ a.card:hover{border-color:var(--line-3);transform:translateY(-2px)}
         <h2>Plug-ins</h2>
         <ul>
           <li><a href="/artfreq">ArtFreq</a></li>
-          <li><a href="/creme" aria-current="page">Crème</a><span class="site-footer__soon">Soon</span></li>
+          <li><a href="/creme" aria-current="page">Crème</a><span class="site-footer__soon">Free</span></li>
           <li><a href="/vocalyst">Vocalyst</a><span class="site-footer__soon">Soon</span></li>
         </ul>
       </div>
@@ -390,6 +406,16 @@ a.card:hover{border-color:var(--line-3);transform:translateY(-2px)}
     <a href="mailto:support@anymeansaudio.com" style="color:inherit;text-decoration:none">support@anymeansaudio.com</a>
   </div>
 </footer>
+<div class="buybar" id="buybar" role="region" aria-label="Get Crème">
+  <div class="wrap buybar__in">
+    <div class="buybar__prod">
+      <span class="el el--creme" aria-hidden="true"><span class="el__n">2</span><span class="el__sym">Cr</span></span>
+      <span class="buybar__name"><strong>Crème</strong><span>VST3 · AU · macOS · Windows</span></span>
+    </div>
+    <a class="btn btn-primary" id="buyBtn" href="https://buy.stripe.com/9B63cw6Vu2xC1zTeXhfYY0e">Get Crème free</a>
+  </div>
+</div>
+
 <!-- @footer:end -->
 
 <script>
@@ -420,6 +446,23 @@ a.card:hover{border-color:var(--line-3);transform:translateY(-2px)}
   });
 })();
 /* @menu:end */
+</script>
+
+<script>
+/* @buy:start */
+(function(){
+  var bar=document.getElementById('buybar'),btn=document.getElementById('buyBtn');
+  if(!bar||!btn)return;
+  var hiders=document.querySelectorAll('[data-hide-buybar]');
+  if(!('IntersectionObserver' in window)||!hiders.length){bar.classList.add('is-on');return;}
+  var visible=new Set();
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){if(e.isIntersecting)visible.add(e.target);else visible.delete(e.target);});
+    bar.classList.toggle('is-on',visible.size===0);
+  },{rootMargin:'-64px 0px -40px 0px'});
+  hiders.forEach(function(el){io.observe(el);});
+})();
+/* @buy:end */
 </script>
 </body>
 </html>
